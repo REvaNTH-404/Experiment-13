@@ -1,8 +1,3 @@
-//Harsh Kumar
-//24070123146
-//B3
-//constructor overloading
-
 #include<iostream>
 using namespace std;
 
@@ -37,3 +32,4 @@ return 0;
 //146   
 //12
 //147
+
