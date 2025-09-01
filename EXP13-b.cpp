@@ -1,8 +1,3 @@
-//Harsh kumar
-//24070123146
-//B3
-//constructors overloading
-
 #include <iostream>
 using namespace std;
 
@@ -62,4 +57,5 @@ int main() {
 /* Output : 
 Car 1: Mileage: 20 km/L
 Car 2: Mileage: 20.04 km/L
+
 Car 3 (copied): Mileage: 20.04 km/L */
